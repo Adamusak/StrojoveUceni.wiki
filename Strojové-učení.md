@@ -23,6 +23,7 @@ Aplikace je frontend pro trénování významů slov v textech. Uživatel čte t
 - konvence - Adam Novák, Martin Veselý
 - implementace frontendu - Adam Novák
 - implementace backendu - Martin Veselý
+- tvorba wiki - Adam Novák
 
 ## Konvence
 - každý člen týmu musí realizovat minimálně 1 část návrhu a implementovat minimálně 1 třídu.
