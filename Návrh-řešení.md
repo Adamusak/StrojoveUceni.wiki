@@ -8,4 +8,4 @@
 ## ER diagram
 ![ER diagram](https://drive.google.com/uc?export=download&id=1ffVqvLA2B14T4xoL8ZENJQQyG9ZZHy5r)
 ## Návrh uživatelského rozhraní
-Snímky obrazovky
+![Snímek obrazovky](https://drive.google.com/uc?export=download&id=1bBeAm4eJnOhFFx2H0AjTjWYmMvyUIH1R)
