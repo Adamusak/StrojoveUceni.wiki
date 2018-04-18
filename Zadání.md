@@ -18,7 +18,8 @@ Aplikace je frontend pro trénování významů slov v textech. Uživatel čte t
 
 ## Přiřazení úkolů:
 - use case diagram - Adam Novák
-- class diagram, struktura databáze - Martin Veselý
+- class diagram - Martin Veselý
+- struktura databáze - Adam Novák
 - návrh uživatelského rozhraní - Adam Novák
 - konvence - Adam Novák, Martin Veselý
 - implementace frontendu - Adam Novák
