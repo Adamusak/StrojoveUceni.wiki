@@ -1,5 +1,6 @@
 # Návrh řešení
 ## Use case diagram
+[Odkaz na soubor s diagramem, který byl vytvořen v aplikaci Astah](https://drive.google.com/file/d/1Oxe_4eCXYxTII442o_IvVAEssSkCABsC/view?usp=sharing)
 ![Diagram užití](https://drive.google.com/uc?export=download&id=1Abx5Q_PWOPchLZUeXYNV8X6IOzgHhoDX)
 
 ## Class diagram
