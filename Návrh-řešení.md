@@ -1,4 +1,3 @@
-# Návrh řešení
 ## Odkazy ke stažení diagramů
 [Odkaz ke stažení balíčku s diagramy, které byly vytvořeny v aplikaci Astah](https://drive.google.com/uc?export=download&id=1-aZzsvF-wPXfJQ7KfBY-_glg8NeuMMcE)
 
