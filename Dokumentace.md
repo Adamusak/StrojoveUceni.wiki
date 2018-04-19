@@ -1,3 +1,5 @@
 # Dokumentace
-## Návod k použití
+## Uživatelská dokumentace
 Návod k použití aplikace
+## Technická dokumentace
+Technická dokumentace
