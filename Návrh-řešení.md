@@ -6,7 +6,7 @@
 ## Use case diagram
 ![Diagram užití](https://drive.google.com/uc?export=download&id=1mWpH7zq7fNh9B60f6eEA2JyIO3AOzio1)
 
-Popisky jednotlivých UC jsou dostupné v balíčku [zde](https://drive.google.com/uc?export=download&id=1gexysSEQOXvQdpn6iO_zJt84vyU03_8X)
+Popisy jednotlivých UC jsou dostupné v balíčku [zde](https://drive.google.com/uc?export=download&id=1gexysSEQOXvQdpn6iO_zJt84vyU03_8X)
 
 ## Class diagram
 ![Diagram tříd](https://drive.google.com/uc?export=download&id=1Tp5T5wnTXCNaUjhTW1Zpd2D7d7kQw8kH)
