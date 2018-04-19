@@ -1,7 +1,7 @@
 ## Odkazy ke stažení diagramů
-[Odkaz ke stažení balíčku s diagramy, které byly vytvořeny v aplikaci Astah](https://drive.google.com/uc?export=download&id=1gexysSEQOXvQdpn6iO_zJt84vyU03_8X)
+[Odkaz ke stažení kompletního balíčku - Návrh řešení](https://drive.google.com/uc?export=download&id=1gexysSEQOXvQdpn6iO_zJt84vyU03_8X)
 
-[Odkaz k přímému stažení souboru s diagramy pro aplikaci Astah](https://drive.google.com/uc?export=download&id=1Oxe_4eCXYxTII442o_IvVAEssSkCABsC)
+[Odkaz ke stažení .asta souboru s diagramy](https://drive.google.com/uc?export=download&id=1Oxe_4eCXYxTII442o_IvVAEssSkCABsC)
 
 ## Use case diagram
 ![Diagram užití](https://drive.google.com/uc?export=download&id=1mWpH7zq7fNh9B60f6eEA2JyIO3AOzio1)
