@@ -1,8 +1,8 @@
 # Návrh řešení
 ## Odkazy ke stažení diagramů
-[Odkaz na soubor s diagramem, který byl vytvořen v aplikaci Astah](https://drive.google.com/file/d/1Oxe_4eCXYxTII442o_IvVAEssSkCABsC/view?usp=sharing)
+[Odkaz ke stažení balíčku s diagramy, které byly vytvořeny v aplikaci Astah](https://drive.google.com/uc?export=download&id=1-aZzsvF-wPXfJQ7KfBY-_glg8NeuMMcE)
 
-[Odkaz k přímému stažení souboru s diagramy pro aplikaci Astah](https://drive.google.com/uc?export=download&id=1Oxe_4eCXYxTII442o_IvVAEssSkCABsC)
+[Odkaz ke přímému stažení souboru s diagramy pro aplikaci Astah](https://drive.google.com/uc?export=download&id=1gUW0B9oT55k7eryeFWB9Egp44R29Zm1L)
 
 ## Use case diagram
 ![Diagram užití](https://drive.google.com/uc?export=download&id=1mWpH7zq7fNh9B60f6eEA2JyIO3AOzio1)
