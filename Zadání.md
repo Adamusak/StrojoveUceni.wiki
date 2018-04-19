@@ -2,8 +2,8 @@
 Tento projekt vzniká jako 2. semestrální práce z předmětu 4IT115 v LS 2017/2018
 
 ## Členové týmu:
-Adam Novák (nova06)
-Martin Veselý (vesm03)
+- Adam Novák (nova06)
+- Martin Veselý (vesm03)
 
 ## Zadání úlohy:
 Strojové učení významu slov
@@ -24,7 +24,7 @@ Aplikace je frontend pro trénování významů slov v textech. Uživatel čte t
 - konvence - Adam Novák, Martin Veselý
 - implementace frontendu - Adam Novák
 - implementace backendu - Martin Veselý
-- tvorba wiki - Adam Novák
+- správa repozitáře a Wiki - Adam Novák
 
 ## Konvence
 - každý člen týmu musí realizovat minimálně 1 část návrhu a implementovat minimálně 1 třídu.
