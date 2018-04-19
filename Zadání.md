@@ -1,4 +1,3 @@
-# Strojové učení
 Tento projekt vzniká jako 2. semestrální práce z předmětu 4IT115 v LS 2017/2018
 
 ## Členové týmu:
